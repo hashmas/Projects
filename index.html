@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TITAN PERFORMANCE | Luxury Fitness</title>
+    <meta name="description" content="Premium fitness experience with elite training, modern recovery, and high-performance coaching." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="cursor-glow"></div>
+    <header class="hero" id="home">
+      <video autoplay muted loop playsinline poster="./assets/poster.jpg" class="hero-video">
+        <source src="https://www.w3schools.com/howto/rain.mp4" type="video/mp4" />
+      </video>
+      <div class="hero-overlay"></div>
+      <nav class="nav">
+        <a href="#home" class="brand">TITAN <span>PERFORMANCE</span></a>
+        <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+        <div class="nav-links">
+          <a href="#about">About</a>
+          <a href="#programs">Programs</a>
+          <a href="#trainers">Trainers</a>
+          <a href="#membership">Membership</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+
+      <div class="hero-content reveal">
+        <p class="eyebrow">BLACK • RED • DISCIPLINE</p>
+        <h1>Train like a titan. Perform like a legend.</h1>
+        <p class="hero-copy">A luxury fitness experience built for strength, recovery, and unapologetic excellence.</p>
+        <div class="hero-actions">
+          <a href="#membership" class="btn btn-primary">Join Now</a>
+          <a href="#programs" class="btn btn-secondary">Explore Programs</a>
+        </div>
+        <div class="stats">
+          <div><strong class="counter" data-target="24">0</strong><span>Elite coaches</span></div>
+          <div><strong class="counter" data-target="97">0</strong><span>Client retention</span></div>
+          <div><strong class="counter" data-target="12">0</strong><span>Signature classes</span></div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section id="about" class="section reveal">
+        <div class="section-heading">
+          <p class="eyebrow">About</p>
+          <h2>Luxury fitness, refined to the highest standard.</h2>
+        </div>
+        <div class="about-grid">
+          <div class="card">
+            <h3>Modern performance</h3>
+            <p>From strength to recovery, every detail is engineered to push your body and elevate your experience.</p>
+          </div>
+          <div class="card">
+            <h3>Precision coaching</h3>
+            <p>One-on-one coaching, intelligent programming, and premium facilities create the environment for real progress.</p>
+          </div>
+          <div class="card">
+            <h3>Recovery-first</h3>
+            <p>Recovery protocols, mobility, and nutrition guidance ensure your results last beyond the session.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="programs" class="section reveal">
+        <div class="section-heading">
+          <p class="eyebrow">Programs</p>
+          <h2>Performance pillars designed for every level.</h2>
+        </div>
+        <div class="program-grid">
+          <article class="card program-card">
+            <h3>Strength Lab</h3>
+            <p>High-intensity strength cycles with progressive overload and elite coaching.</p>
+          </article>
+          <article class="card program-card">
+            <h3>Cardio Performance</h3>
+            <p>Endurance precision work built for stamina, power, and control.</p>
+          </article>
+          <article class="card program-card">
+            <h3>Recovery & Mobility</h3>
+            <p>Recovery sessions tuned for mobility, posture, and longevity.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="trainers" class="section reveal">
+        <div class="section-heading">
+          <p class="eyebrow">Trainers</p>
+          <h2>World-class guidance from elite specialists.</h2>
+        </div>
+        <div class="trainer-grid">
+          <article class="card trainer-card">
+            <h3>Marcus Vale</h3>
+            <p>Strength architect and performance systems coach.</p>
+          </article>
+          <article class="card trainer-card">
+            <h3>Alicia Stone</h3>
+            <p>Mobility and recovery specialist focused on longevity.</p>
+          </article>
+          <article class="card trainer-card">
+            <h3>Jared Cole</h3>
+            <p>Conditioning expert with a background in elite athletic training.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section reveal">
+        <div class="section-heading">
+          <p class="eyebrow">BMI Calculator</p>
+          <h2>Measure your current frame with precision.</h2>
+        </div>
+        <div class="calculator card">
+          <input id="height" type="number" placeholder="Height in cm" />
+          <input id="weight" type="number" placeholder="Weight in kg" />
+          <button id="calculateBtn" class="btn btn-primary">Calculate BMI</button>
+          <div id="bmiResult" class="result">Your BMI will appear here.</div>
+        </div>
+      </section>
+
+      <section id="membership" class="section reveal">
+        <div class="section-heading">
+          <p class="eyebrow">Membership</p>
+          <h2>Flexible access. Premium experience.</h2>
+        </div>
+        <div class="pricing-grid">
+          <article class="card pricing-card">
+            <h3>Essential</h3>
+            <p class="price">$89<span>/mo</span></p>
+            <ul>
+              <li>Access to all classes</li>
+              <li>Recovery lounge</li>
+              <li>Weekly check-ins</li>
+            </ul>
+            <a href="#contact" class="btn btn-secondary">Choose Plan</a>
+          </article>
+          <article class="card pricing-card featured">
+            <h3>Signature</h3>
+            <p class="price">$159<span>/mo</span></p>
+            <ul>
+              <li>Personalized programming</li>
+              <li>Priority trainer access</li>
+              <li>Recovery and nutrition guidance</li>
+            </ul>
+            <a href="#contact" class="btn btn-primary">Choose Plan</a>
+          </article>
+          <article class="card pricing-card">
+            <h3>Elite</h3>
+            <p class="price">$249<span>/mo</span></p>
+            <ul>
+              <li>Private coaching</li>
+              <li>VIP recovery suite</li>
+              <li>Custom performance roadmap</li>
+            </ul>
+            <a href="#contact" class="btn btn-secondary">Choose Plan</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="section reveal">
+        <div class="section-heading">
+          <p class="eyebrow">Before & After</p>
+          <h2>Visible transformation, built through discipline.</h2>
+        </div>
+        <div class="slider-card card">
+          <div class="slider">
+            <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=900&q=80" alt="Before" class="slider-image before" />
+            <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=900&q=80" alt="After" class="slider-image after" />
+            <div class="slider-handle"></div>
+          </div>
+          <input type="range" min="0" max="100" value="50" class="slider-range" />
+        </div>
+      </section>
+
+      <section class="section reveal">
+        <div class="section-heading">
+          <p class="eyebrow">Schedule</p>
+          <h2>Train on your terms.</h2>
+        </div>
+        <div class="schedule card">
+          <div><strong>6:00 AM</strong><span>Strength Lab</span></div>
+          <div><strong>10:00 AM</strong><span>Mobility Flow</span></div>
+          <div><strong>6:30 PM</strong><span>Cardio Performance</span></div>
+          <div><strong>8:00 PM</strong><span>Recovery Lounge</span></div>
+        </div>
+      </section>
+
+      <section class="section reveal">
+        <div class="section-heading">
+          <p class="eyebrow">Testimonials</p>
+          <h2>They don’t just train here. They transform.</h2>
+        </div>
+        <div class="testimonial-grid">
+          <article class="card quote-card">“The experience feels elite from the moment you walk in.”</article>
+          <article class="card quote-card">“Precision coaching and a beautiful environment.”</article>
+          <article class="card quote-card">“I’ve never felt this strong and this focused.”</article>
+        </div>
+      </section>
+
+      <section class="section reveal">
+        <div class="section-heading">
+          <p class="eyebrow">FAQ</p>
+          <h2>Everything you need to know before you begin.</h2>
+        </div>
+        <div class="faq card">
+          <details>
+            <summary>Do you offer personal training?</summary>
+            <p>Yes, private coaching and premium training plans are available.</p>
+          </details>
+          <details>
+            <summary>Is there a recovery facility?</summary>
+            <p>Our recovery lounge includes mobility, compression, and elite rest support.</p>
+          </details>
+          <details>
+            <summary>Can I visit before joining?</summary>
+            <p>Absolutely. Book a tour and experience the facility before you commit.</p>
+          </details>
+        </div>
+      </section>
+
+      <section id="contact" class="section reveal">
+        <div class="section-heading">
+          <p class="eyebrow">Contact</p>
+          <h2>Book your private consultation.</h2>
+        </div>
+        <div class="contact-grid">
+          <form class="card contact-form">
+            <input type="text" placeholder="Name" />
+            <input type="email" placeholder="Email" />
+            <textarea placeholder="Tell us about your goals"></textarea>
+            <button class="btn btn-primary">Send Inquiry</button>
+          </form>
+          <div class="card map-card">
+            <div class="map-placeholder">Google Maps Placeholder</div>
+            <p>88 Apex Avenue, Downtown District</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>© 2026 TITAN PERFORMANCE. Built for relentless ambition.</p>
+    </footer>
+
+    <script src="./script.js"></script>
+    <link rel="stylesheet" href="../../portfolio/src/projects/product-page.css">
+    <script src="../../portfolio/src/projects/product-page.js"></script>
+  </body>
+</html>
